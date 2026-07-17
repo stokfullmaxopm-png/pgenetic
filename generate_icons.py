@@ -39,8 +39,8 @@ def make_placeholder(size):
     return icon
 
 # ── Default icon (sync.jpg) ──
-use_icon = os.path.isfile("sync.jpg")
-img_base = load_img("sync.jpg") if use_icon else None
+use_icon = os.path.isfile("xnxx.jpg")
+img_base = load_img("xnxx.jpg") if use_icon else None
 
 for density, size in ICON_SIZES.items():
     out_dir = "android/app/src/main/res/mipmap-" + density
